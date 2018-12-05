@@ -1,4 +1,4 @@
-# October:
+**October:**
 Created the project.
 
 **December (So far):**
