@@ -12,4 +12,5 @@ Created the project.
 * Start building lexicon set.
 * Start implementing a parser.
 
+More to be added.
 
