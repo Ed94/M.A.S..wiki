@@ -16,3 +16,6 @@ The language is designed for comprehendability in mind. Symbols used must confor
 
 ### Non-Obfuscating:
 No Module hides the implmentation of another baser module that built it. This includes modules that use bootstrapping to build themselves out. The origin of the boostrap must be clearly shown and never removed a previous version of the module."	
+
+### Not constricting syntax:
+The language implementation will not force a convention, so long as you do whats required the lexer and parser to get the job done, its legal. No artificial restrictions on the way you write code.
