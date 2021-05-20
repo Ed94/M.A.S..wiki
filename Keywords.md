@@ -53,14 +53,14 @@
 | Token / Expression | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
 | byte | MIAL, CL0 |  |
-| enum | | |
-| enum<u<8-64, DM> or enum# | | |
-| ptr | | |
-| bool | | |
-| u<8-64>, DM> or u# | | |
-| s<8-64> , DM> or s# | | |
-| f<32-64> or f# | | |
-| char<u<8-64> or s<8-64>> or char# | | |
+| enum | MIAL, CL0 | |
+| enum<u<8-64, DM> or enum# | CL[1, 2, 3, 4] | |
+| ptr | MIAL, Compiler | |
+| bool | Compiler | |
+| u<8-64>, DM> or u# | Compiler | |
+| s<8-64> , DM> or s# | Compiler | |
+| f<32-64> or f# | Compiler | |
+| char<u<8-64> or s<8-64>> or char# | MIAL, Compiler |  |
 | fn | MIAL, Compiler | Built-in shorthand of `fn (`no params`) ret null` |
 | fn ( `parameters` ) | MIAL, Compiler | Built-in shorthand of `fn (`parameters`) ret null` |
 | fn ret Type | MIAL, CL0 |  |
