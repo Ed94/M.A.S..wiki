@@ -1,5 +1,7 @@
 # Formatting 
 
+*These are ignored by the lexer*
+
 | Token | Modules - Layers | Definition |
 | :-- | :-- | :-- |
 | Whitespace | All | |
