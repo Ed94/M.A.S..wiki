@@ -3,9 +3,9 @@
 
 | Token | Modules - Layers | Definition |
 | :-- | :-- | :-- |
-| Whitespace | All | |
-| {} | All | |
-| \n | All | |
+| ` ` Whitespace | All | Its whitespace... |
+| {} | All | Its a scope decorators. Abuse this for serialization... |
+| `NewLine` | All | Differing standards between systems make this complicated... |
 
 ## Sectors
 
@@ -68,9 +68,9 @@
 
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
-| alignment | | |
+| objalign | | |
 | offset | | |
-| position | | |
+| objpos | | |
 | ptr | | |
 | size | | |
 | stack | | |
