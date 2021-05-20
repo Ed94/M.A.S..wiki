@@ -33,9 +33,7 @@
 
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
-| :: | All |  |
 | () | | MIAL, Compiler | |
-| . | | |
 | align 
 | call | MIAL | |
 | goto | MIAL, CL[0, 1] | |
@@ -61,8 +59,12 @@
 
 ## Operators
 
+#### Access
+
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
+| . | | 
+| :: | All |  |
 
 #### Arithmetic
 
@@ -80,6 +82,14 @@
 | = | Compiler | Value assignment. |
 | ++ | Compiler | Increment. |
 | -- | Compiler | Decrement. |
+| val | MIAL | |
+
+#### Declaration
+
+| Token | Modules - Layers |  Definition |
+| :-- | :-- | :-- |
+| : | CL1 | |
+| sym | MIAL | |
 
 #### Logical
 
@@ -88,15 +98,13 @@
 | and | All | |
 | or | | |
 | not | MIAL | |
-| pop | MIAL, CL0 | |
-| push | MIAL, CL0 | |
-| sym | MIAL | |
-| val | MIAL | |
 
 #### Memory
 
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
+| pop | MIAL, CL0 | |
+| push | MIAL, CL0 | |
 | allocate | MIAL, CL[0, 1, 2] | |
 | deallocate | MIAL, CL[0, 1, 2] | |
 
