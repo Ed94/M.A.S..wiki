@@ -38,10 +38,8 @@
 | () | | MIAL, Compiler | |
 | [] | | |
 | align 
-| call | MIAL | |
 | goto | MIAL, CL[0, 1] | |
 | label | MIAL, CL0 | |
-| not | MIAL | |
 | pass | CL1 | |
 | pub | Compiler |  |
 | ret | MIAL, Compiler | |
