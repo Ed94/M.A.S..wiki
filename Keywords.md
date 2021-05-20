@@ -1,10 +1,3 @@
-# Handler Definitions
-| Token | Modules - Layers | Definition |
-| :-- | :-- | :-- |
-| Symbol | All | Named addressable defined unit of contextual reference for implementation. |
-| Members | All | | 
-| Context | | A symbol that acts as a named scope for other symbols. |
-
 ## Formatting
 *These are ignored by the lexer.*
 
