@@ -19,6 +19,7 @@
 | heap | MIAL, Compiler | |
 | defer | CL1 | |
 | else | MIAL, Compiler | |
+| else if | CL[2, 3, 4] | |
 | if | MIAL, Compiler | |
 | in | MIAL, Compiler | |
 | loop | CL[0,1] | |
