@@ -3,3 +3,5 @@ This is a prototype compile module layer used for producing an mvp of MAS. It mi
 ## Tokens
 
 ## Parsing
+
+Statement parsing is limited to CL0/1's 1 action per statement.
