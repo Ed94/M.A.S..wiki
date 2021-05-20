@@ -35,7 +35,7 @@
 
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
-| () | | MIAL, Compiler | |
+| () | MIAL, Compiler | |
 | [] | | |
 | align 
 | goto | MIAL, CL[0, 1] | |
