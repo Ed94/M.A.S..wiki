@@ -61,12 +61,12 @@
 | s<8-64> , DM> or s# | | |
 | f<32-64> or f# | | |
 | char<u<8-64> or s<8-64>> or char# | | |
-| fn | MIAL, Compiler | Built-in shorthand of `fn ( `no tokens` ) ret null` |
-| fn ( ) | | |
-| fn ret Type | | |
-| fn ( tokens ) ret Type | | |
-| fn -> Type | CL[1, 2, 3, 4] | Built-in shorthand of `fn (`no tokens`) ret Type` |
-| fn ( tokens ) -> Type | CL[1, 2, 3, 4] | Full function definition. |
+| fn | MIAL, Compiler | Built-in shorthand of `fn (`no params`) ret null` |
+| fn ( `parameters` ) | MIAL, Compiler | Built-in shorthand of `fn (`parameters`) ret null` |
+| fn ret Type | MIAL, CL0 |  |
+| fn ( `parameters` ) ret Type | MIAL, CL0 | Full function definition. |
+| fn -> Type | CL[1, 2, 3, 4] | Built-in shorthand of `fn (`no params`) -> Type` |
+| fn ( `parameters` ) -> Type | CL[1, 2, 3, 4] | Full function definition. |
 
 | str<ascii, utf#> or str##code | | |
 
