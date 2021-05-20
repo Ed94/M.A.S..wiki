@@ -63,13 +63,23 @@
 
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
-| = | Compiler | Value assignment. |
+
+#### Arithmetic
+
+| Token | Modules - Layers |  Definition |
+| :-- | :-- | :-- |
 | + | Compiler | |
 | - | Compiler | |
 | * | Compiler | |
 | / | Compiler | |
 
-### Logical
+#### Assignment
+
+| Token | Modules - Layers |  Definition |
+| :-- | :-- | :-- |
+| = | Compiler | Value assignment. |
+
+#### Logical
 
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
