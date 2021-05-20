@@ -28,7 +28,6 @@
 | static | MIAL, Compiler | |
 | switch | CL1 | |
 
-
 ## Specifiers
 
 | Token | Modules - Layers |  Definition |
@@ -53,7 +52,31 @@
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
 | byte | MIAL, CL0 |  |
-| 
+| enum | | |
+| ptr | | |
+| bool | | |
+| u<8-64>, DM> or u# | | |
+| s<8-64> , DM> or s# | | |
+| f<32-64> or f# | | |
+| char<u<8-64> or s<8-64>> or char# | | |
+| fn | | |
+| fn () | | |
+| fn ret Type | | |
+| fn () ret Type | | |
+
+| str<ascii, utf#> or str##code | | |
+
+## Default Members
+
+| Token | Modules - Layers |  Definition |
+| :-- | :-- | :-- |
+| alignment | | |
+| offset | | |
+| position | | |
+| ptr | | |
+| size | | |
+| stack | | |
+| type | | |
 
 ## Literals
 
