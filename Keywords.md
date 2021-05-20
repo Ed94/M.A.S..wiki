@@ -22,7 +22,7 @@
 | else | MIAL, Compiler | |
 | else if | CL[2, 3, 4] | |
 | if | MIAL, Compiler | |
-| in | MIAL, Compiler | |
+| in | Compiler | |
 | loop | CL[0,1] | |
 | loop if | CL[2, 3, 4] | |
 | loop body : if : ; | CL[2, 3, 4] | |
