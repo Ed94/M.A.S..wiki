@@ -78,6 +78,8 @@
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
 | = | Compiler | Value assignment. |
+| ++ | Compiler | Increment. |
+| -- | Compiler | Decrement. |
 
 #### Logical
 
@@ -86,11 +88,20 @@
 | and | All | |
 | or | | |
 | not | MIAL | |
-| allocate | MIAL, CL[0, 1, 2] | |
-| deallocate | MIAL, CL[0, 1, 2] | |
-| call | MIAL | |
 | pop | MIAL, CL0 | |
 | push | MIAL, CL0 | |
 | sym | MIAL | |
 | val | MIAL | |
 
+#### Memory
+
+| Token | Modules - Layers |  Definition |
+| :-- | :-- | :-- |
+| allocate | MIAL, CL[0, 1, 2] | |
+| deallocate | MIAL, CL[0, 1, 2] | |
+
+#### Procedural
+
+| Token | Modules - Layers |  Definition |
+| :-- | :-- | :-- |
+| call | MIAL | |
