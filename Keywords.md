@@ -24,7 +24,7 @@
 | in | MIAL, Compiler | |
 | loop | CL[0,1] | |
 | loop if | CL[2, 3, 4] | |
-| loop : if : ; | CL[2, 3, 4] | |
+| loop body : if : ; | CL[2, 3, 4] | |
 | pub | MIAL |  |
 | source | MIAL | |
 | stack | MIAL, Compiler | |
