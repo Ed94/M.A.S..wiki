@@ -4,7 +4,7 @@
 | :-- | :-- | :-- |
 | Whitespace | All | |
 | {} | All | |
-
+| \n | All | |
 
 ## Sectors
 
@@ -32,6 +32,7 @@
 
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
+| :: | All |  |
 | () | | MIAL, Compiler | |
 | align 
 | call | MIAL | |
