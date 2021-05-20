@@ -22,6 +22,7 @@
 | if | MIAL, Compiler | |
 | in | MIAL, Compiler | |
 | loop | CL[0,1] | |
+| pub | MIAL |  |
 | source | MIAL | |
 | stack | MIAL, Compiler | |
 | static | MIAL, Compiler | |
@@ -39,7 +40,7 @@
 | label | MIAL, CL0 | |
 | not | MIAL | |
 | pass | CL1 | |
-| pub | MIAL, Compiler |  |
+| pub | Compiler |  |
 | ret | MIAL, Compiler | |
 | ro | CL[0, 1] | |
 | struct | MIAL, Compiler | |
