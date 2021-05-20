@@ -61,14 +61,7 @@
 | s<8-64> , DM> or s# | Compiler | |
 | f<32-64> or f# | Compiler | |
 | char<u<8-64> or s<8-64>> or char# | MIAL, Compiler |  |
-| fn | MIAL, Compiler | Built-in shorthand of `fn (`no params`) ret null` |
-| fn ( `parameters` ) | MIAL, Compiler | Built-in shorthand of `fn (`parameters`) ret null` |
-| fn ret Type | MIAL, CL0 |  |
-| fn ( `parameters` ) ret Type | MIAL, CL0 | Full function definition. |
-| fn -> Type | CL[1, 2, 3, 4] | Built-in shorthand of `fn (`no params`) -> Type` |
-| fn ( `parameters` ) -> Type | CL[1, 2, 3, 4] | Full function definition. |
-
-| str<ascii, utf#> or str##code | | |
+| fn | MIAL, Compiler | Function | 
 
 ## Default Members
 
@@ -90,7 +83,7 @@
 
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
-| . | | 
+| . | | |
 | :: | All |  |
 
 #### Arithmetic
@@ -101,6 +94,11 @@
 | - | Compiler | |
 | * | Compiler | |
 | / | Compiler | |
+| & | | |
+| \| | | |
+| ~ | | |
+| % | | |
+| ^ | | |
 
 #### Assignment
 
@@ -115,6 +113,12 @@
 
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
+| == | | |
+| != | | |
+| >= | | |
+| <= | | |
+| > | | |
+| < | | |
 
 #### Declaration
 
@@ -122,6 +126,7 @@
 | :-- | :-- | :-- |
 | : | CL1 | |
 | :; | All | Declare a scope of a sector. |
+| -> | | |
 | sym | MIAL | |
 
 #### Logical
