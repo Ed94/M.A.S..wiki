@@ -11,7 +11,6 @@
 
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
-| :; | All | |
 | alias | All | |
 | bp | MIAL |  |
 | case | CL1 | |
@@ -94,6 +93,7 @@
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
 | : | CL1 | |
+| :; | All | Declare a scope of a sector. |
 | sym | MIAL | |
 
 #### Logical
