@@ -105,9 +105,14 @@
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
 | = | Compiler | Value assignment. |
-| += | CL[1, 2, 3, 4] | |
-| += | CL[1, 2, 3, 4] | |
-| += | CL[1, 2, 3, 4] | |
+| += | CL[2, 3, 4] | |
+| -= | CL[2, 3, 4] | |
+| *= | CL[2, 3, 4] | |
+| /= | CL[2, 3, 4] | |
+| %= | CL[2, 3, 4] | |
+| &= | CL[2, 3, 4] | |
+| |= | CL[1, 2, 3, 4] | |
+| ^= | CL[1, 2, 3, 4] | |
 | ++ | Compiler | Increment. |
 | -- | Compiler | Decrement. |
 | val | MIAL | |
