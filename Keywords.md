@@ -64,10 +64,21 @@
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
 | = | Compiler | Value assignment. |
+| + | Compiler | |
+| - | Compiler | |
+| * | Compiler | |
+| / | Compiler | |
+
+### Logical
+
+| Token | Modules - Layers |  Definition |
+| :-- | :-- | :-- |
+| and | All | |
+| or | | |
+| not | MIAL | |
 | allocate | MIAL, CL[0, 1, 2] | |
 | deallocate | MIAL, CL[0, 1, 2] | |
 | call | MIAL | |
-| not | MIAL | |
 | pop | MIAL, CL0 | |
 | push | MIAL, CL0 | |
 | sym | MIAL | |
