@@ -22,6 +22,7 @@
 | if | MIAL, Compiler | |
 | in | MIAL, Compiler | |
 | loop | CL[0,1] | |
+| loop conditional | CL[2, 3, 4] | |
 | pub | MIAL |  |
 | source | MIAL | |
 | stack | MIAL, Compiler | |
