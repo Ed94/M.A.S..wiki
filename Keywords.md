@@ -32,6 +32,7 @@
 | not | MIAL | |
 | pass | CL1 | |
 | pub | MIAL, Compiler |  |
+| ret | MIAL, Compiler | |
 | ro | CL[0, 1] | |
 | struct | MIAL, Compiler | |
 | sym | MIAL | |
@@ -44,13 +45,19 @@
 | :-- | :-- | :-- |
 | byte | MIAL, CL0 |  |
 
+## Literals
+
 ## Operators
 
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
+| = | Compiler | Value assignment. |
+| allocate | MIAL, CL[0, 1, 2] | |
+| deallocate | MIAL, CL[0, 1, 2] | |
 | call | MIAL | |
 | not | MIAL | |
 | pop | MIAL, CL0 | |
 | push | MIAL, CL0 | |
 | sym | MIAL | |
 | val | MIAL | |
+
