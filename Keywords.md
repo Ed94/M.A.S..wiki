@@ -54,18 +54,19 @@
 | :-- | :-- | :-- |
 | byte | MIAL, CL0 |  |
 | enum | | |
+| enum<u<8-64, DM> or enum# | | |
 | ptr | | |
 | bool | | |
 | u<8-64>, DM> or u# | | |
 | s<8-64> , DM> or s# | | |
 | f<32-64> or f# | | |
 | char<u<8-64> or s<8-64>> or char# | | |
-| fn | MIAL, Compiler | Built-in shorthand of `fn() ret null` |
-| fn () | | |
+| fn | MIAL, Compiler | Built-in shorthand of `fn ( `no tokens` ) ret null` |
+| fn ( ) | | |
 | fn ret Type | | |
-| fn () ret Type | | |
-| fn -> Type | | |
-| fn () -> Type | | |
+| fn ( tokens ) ret Type | | |
+| fn -> Type | CL[1, 2, 3, 4] | Built-in shorthand of `fn (`no tokens`) ret Type` |
+| fn ( tokens ) -> Type | CL[1, 2, 3, 4] | Full function definition. |
 
 | str<ascii, utf#> or str##code | | |
 
