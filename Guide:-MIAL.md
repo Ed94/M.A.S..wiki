@@ -1,6 +1,6 @@
 # MIAL: Machine Instruction Abstraction Layer.
 
-This is a module with a single layer. Its only intended to be used sparsely as an auxiliary layer with use in hand-written implementation and mainly as a backend code generation. MIAL acts an explicit way to define any sort of direct intention for direct translation to a target ISA or IR, while also being easy on the eyes (relatively speaking).
+This is a module with a single layer. Its only intended to be used sparsely as an auxiliary layer with use in hand-written implementation and mainly as a backend generated code. MIAL acts an explicit way to define any sort of direct intention for direct translation to a target ISA or IR, while also being easy on the eyes (relatively speaking).
 
 ## Sectors
 
