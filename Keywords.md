@@ -84,6 +84,11 @@
 | -- | Compiler | Decrement. |
 | val | MIAL | |
 
+#### Comparison
+
+| Token | Modules - Layers |  Definition |
+| :-- | :-- | :-- |
+
 #### Declaration
 
 | Token | Modules - Layers |  Definition |
@@ -96,8 +101,8 @@
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
 | and | All | |
-| or | | |
-| not | MIAL | |
+| or | All | |
+| not | All | |
 
 #### Memory
 
