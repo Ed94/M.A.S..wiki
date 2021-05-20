@@ -2,31 +2,52 @@
 
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
+| : | All | |
+| ; | All | |
 | alias | All | |
 | bp | MIAL |  |
-| case | Compiler-L1 | |
+| case | CL1 | |
 | ct | MIAL, Compiler | |
 | fn | MIAL, Compiler | |
 | heap | MIAL, Compiler | |
-| defer | Compiler-L1 | |
+| defer | CL1 | |
 | else | MIAL, Compiler | |
 | if | MIAL, Compiler | |
 | in | MIAL, Compiler | |
-| loop | Compiler-L[0,1] | |
-| pass | Compiler-L1 | |
+| loop | CL[0,1] | |
 | source | MIAL | |
 | stack | MIAL, Compiler | |
 | static | MIAL, Compiler | |
-| switch | Compiler-L1 | |
+| switch | CL1 | |
+
 
 ## Specifiers
 
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
+| () | | MIAL, Compiler | |
+| call | MIAL | |
+| goto | MIAL, CL[0, 1] | |
+| label | MIAL, CL0 | |
+| not | MIAL | |
+| pass | CL1 | |
 | pub | MIAL, Compiler |  |
+| struct | MIAL, Compiler | |
+| sym | MIAL | |
+| val | MIAL | |
+| volatile | Compiler | |
 
 ## Types
 
+| Token | Modules - Layers |  Definition |
+| :-- | :-- | :-- |
+| byte | MIAL, CL0 |  |
+
 ## Operators
 
-
+| Token | Modules - Layers |  Definition |
+| :-- | :-- | :-- |
+| call | MIAL | |
+| not | MIAL | |
+| sym | MIAL | |
+| val | MIAL | |
