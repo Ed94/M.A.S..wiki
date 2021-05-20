@@ -1,3 +1,11 @@
+# Formatting 
+
+| Token | Modules - Layers | Definition |
+| :-- | :-- | :-- |
+| Whitespace | All | |
+| {} | All | |
+
+
 ## Sectors
 
 | Token | Modules - Layers |  Definition |
