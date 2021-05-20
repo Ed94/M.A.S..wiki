@@ -4,5 +4,6 @@ This is a prototype compile module layer used for producing an mvp of MAS. It mi
 
 ## Parsing
 
-Statement parsing is limited to CL0/1's 1 action per statement. The only composite action allowed is operator to assignment. However no composite operators will be supported. Every statement must end with a `;`.   
+Statement parsing is limited to CL0/1's 1 action per statement. The only composite action allowed is operator to assignment. However no composite operators will be supported. 
+Every statement must end with a `;`.   
 All sectors and specifiers must use the scope declarator syntax: `: body ;`.
