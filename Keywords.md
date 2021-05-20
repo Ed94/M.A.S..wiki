@@ -33,6 +33,7 @@
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
 | () | | MIAL, Compiler | |
+| [] | | |
 | align 
 | call | MIAL | |
 | goto | MIAL, CL[0, 1] | |
@@ -49,7 +50,7 @@
 
 ## Types
 
-| Token | Modules - Layers |  Definition |
+| Token / Expression | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
 | byte | MIAL, CL0 |  |
 | enum | | |
@@ -59,10 +60,12 @@
 | s<8-64> , DM> or s# | | |
 | f<32-64> or f# | | |
 | char<u<8-64> or s<8-64>> or char# | | |
-| fn | | |
+| fn | MIAL, Compiler | Built-in shorthand of fn() ret null |
 | fn () | | |
 | fn ret Type | | |
 | fn () ret Type | | |
+| fn -> Type | | |
+| fn () -> Type | | |
 
 | str<ascii, utf#> or str##code | | |
 
