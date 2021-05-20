@@ -60,7 +60,7 @@
 | s<8-64> , DM> or s# | | |
 | f<32-64> or f# | | |
 | char<u<8-64> or s<8-64>> or char# | | |
-| fn | MIAL, Compiler | Built-in shorthand of fn() ret null |
+| fn | MIAL, Compiler | Built-in shorthand of `fn() ret null` |
 | fn () | | |
 | fn ret Type | | |
 | fn () ret Type | | |
