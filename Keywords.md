@@ -3,7 +3,7 @@
 
 | Token | Modules - Layers | Definition |
 | :-- | :-- | :-- |
-| ` ` Whitespace | All | Its whitespace... |
+| `  `   "Whitespace" | All | Its whitespace... |
 | {} | All | Its a scope decorators. Abuse this for serialization... |
 | `NewLine` | All | Differing standards between systems make this complicated... |
 
@@ -11,6 +11,7 @@
 
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
+| (Symbol or Parameter Composite) | MIAL, Compiler | Context |
 | alias | All | |
 | bp | MIAL |  |
 | case | CL1 | |
@@ -35,10 +36,9 @@
 
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
-| () | MIAL, Compiler | |
 | [] | | |
-| align 
-| goto | MIAL, CL[0, 1] | |
+| align | | |
+| goto | MIAL, CL[0, 1] |  |
 | label | MIAL, CL0 | |
 | pass | CL1 | |
 | pub | Compiler |  |
@@ -53,11 +53,11 @@
 
 | Token / Expression | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
-| byte | MIAL, CL0 |  |
-| enum | MIAL, CL0 | |
+| byte | MIAL, CL0 | 8-bits. Not associated with a type. |
+| enum | MIAL, CL0 | Ease of use, enumeration type. An unspecified size will be defined by the handler. |
 | enum<u<8-64, DM> or enum# | CL[1, 2, 3, 4] | |
-| ptr | MIAL, Compiler | |
-| bool | Compiler | |
+| ptr<8-64, DM> or ptr | MIAL, Compiler | Indirection type. `ptr` defaults to the data model's type. |
+| bool<8-64> bool, bool# | Compiler | Boolean type. `bool` defaults to a byte.  |
 | u<8-64>, DM> or u# | Compiler | |
 | s<8-64> , DM> or s# | Compiler | |
 | f<32-64> or f# | Compiler | |
