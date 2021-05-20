@@ -2,8 +2,7 @@
 
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
-| : | All | |
-| ; | All | |
+| :; | All | |
 | alias | All | |
 | bp | MIAL |  |
 | case | CL1 | |
@@ -26,12 +25,14 @@
 | Token | Modules - Layers |  Definition |
 | :-- | :-- | :-- |
 | () | | MIAL, Compiler | |
+| align 
 | call | MIAL | |
 | goto | MIAL, CL[0, 1] | |
 | label | MIAL, CL0 | |
 | not | MIAL | |
 | pass | CL1 | |
 | pub | MIAL, Compiler |  |
+| ro | CL[0, 1] | |
 | struct | MIAL, Compiler | |
 | sym | MIAL | |
 | val | MIAL | |
@@ -49,5 +50,7 @@
 | :-- | :-- | :-- |
 | call | MIAL | |
 | not | MIAL | |
+| pop | MIAL, CL0 | |
+| push | MIAL, CL0 | |
 | sym | MIAL | |
 | val | MIAL | |
