@@ -1,14 +1,18 @@
+## General Syntax
+
+
 ## Sectors
 
 | |
 |:--|
-| |
+| ct |
+| fn |
 
-## Specifiers
+## Sector Specifier 
 
 | |
 |:--|
-| |
+| pub |
 
 ## Types
 
