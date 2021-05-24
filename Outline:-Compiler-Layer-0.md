@@ -18,7 +18,7 @@
 
 | |
 |:--|
-| |
+| byte |
 
 ## Sector and Specifier Order
 
