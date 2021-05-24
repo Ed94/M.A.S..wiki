@@ -61,7 +61,7 @@
 | u<8-64>, DM> or u# | Compiler | |
 | s<8-64> , DM> or s# | Compiler | |
 | f<32-64> or f# | Compiler | |
-| char<u<8-64> or s<8-64>><encoding (optional)> or char#<encoding (optional)> | MIAL, Compiler | Used for character data, encoding is optional, however if used will enforce the encoding for the data. |
+| char<u<8-64> or s<8-64>><encoding (optional)> or char#<encoding (optional)> | MIAL, Compiler | Used for character data, encoding is optional, however if used will enforce the encoding for the data (Not on MIAL or CL0). |
 | fn | MIAL, Compiler | Function | 
 
 ## Default Members
