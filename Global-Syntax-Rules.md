@@ -1,1 +1,0 @@
-The first line of every file is the intended scope and file name specifier.
